@@ -1,0 +1,31 @@
+table{
+border-spacing: 10px;
+border-collapse:separate ;
+padding: 150px ;
+}
+thead{
+    background-color: teal;
+    font-family: calibri;
+    color: white;
+    font-size: 16px;
+}
+tbody{
+    background-color: red;
+    font-family: calibri;
+    color: white;
+    font-size: 19px;
+    
+}
+tfoot{
+    background-color: gray;
+    color: white;
+}
+
+th,td {
+    padding: 10px;
+}
+
+.main{
+    width: 150px; 
+     height: 100px;
+}
