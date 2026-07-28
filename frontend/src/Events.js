@@ -39,7 +39,7 @@ export default function Events(){
 
 							<div className="col-lg-6 order-lg-2 order-3">
 								<div className="event_content">
-									<div className="event_name"><a className="trans_200" href="#"> {val.title} </a></div>
+									<div className="event_name"><a className="trans_200" href="/"> {val.title} </a></div>
 									<div className="event_location"> {val.subtitle} </div>
 									<p> {val.para} </p>
 								</div>

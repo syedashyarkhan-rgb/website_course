@@ -26,7 +26,7 @@ export default function Updateevent() {
             setPara(res.data.para)
             setpicture(res.data.src)
         })  
-        },[])
+        },[id])
         
        const add=(e)=>{
         

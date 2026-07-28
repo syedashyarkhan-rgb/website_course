@@ -22,7 +22,7 @@ export default function Updateregister() {
             setpara(res.data.paragraph)
             setLink(res.data.address)
         })  
-        },[])
+        },[id])
 
        const data=(e)=>{
 

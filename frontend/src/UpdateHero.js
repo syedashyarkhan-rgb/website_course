@@ -29,7 +29,7 @@ export default function UpdateHero() {
         setIcon(res.data.icon);
         setTitle(res.data.title);
       });
-  }, []);
+  }, [id]);
 
   const data = (e) => {
 

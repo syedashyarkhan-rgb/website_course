@@ -202,7 +202,7 @@ export default function ListUsers()
                       {v._id}
                     </td>
                     <td>{v.name}</td><td>{v.password}</td><td>{v.email}</td><td>{v.role}</td>
-                  <td><a href='#' onClick={() => deluser(v._id)}>delete</a></td>
+                  <td><a href='/' onClick={(e) => {e.preventDefault(); deluser(v._id)}}>delete</a></td>
                   <td><a href={"/updateuser/" + v._id}>Edit</a></td>
                     <td>Operations</td>
                     <td><span className="badge text-bg-success">Active</span></td>
@@ -223,7 +223,7 @@ export default function ListUsers()
         */}
     <footer className="admin-footer">
         <div className="container-fluid px-3 px-lg-4">
-          <span>Copyright 2026 adminHMD. <br/> Developed by <a target="_blank" className="fw-bold text-success" href="https://github.com/HasanMahmudDev">Md. Hasan Mahmud</a> • Distributed by <a target="_blank" className="fw-bold text-success" href="https://themewagon.com">ThemeWagon</a> </span>
+          <span>Copyright 2026 adminHMD. <br/> Developed by <a target="_blank" className="fw-bold text-success" href="https://github.com/HasanMahmudDev">Md. Hasan Mahmud</a> • Distributed by <a target="_blank"  rel="noreferrer" className="fw-bold text-success" href="https://themewagon.com">ThemeWagon</a> </span>
           <span>Professional dashboard template.</span>
         </div>
       </footer>

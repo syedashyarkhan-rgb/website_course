@@ -36,7 +36,7 @@ export default function Updatenewspost() {
             setButton(res.data.button)
             setCategory(res.data.category)
         })  
-        },[])
+        },[id])
 
         const doadd=(e)=>{
           

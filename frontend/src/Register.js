@@ -47,7 +47,7 @@ export default function Register(){
 						<div className="register_content text-center">
 							<h1 className="register_title"> {val.title} </h1>
 							<p className="register_text"> {val.paragraph} </p>
-							<div className="button button_1 register_button mx-auto trans_200"><a href="#"> {val.address} </a></div>
+							<div className="button button_1 register_button mx-auto trans_200"><a href="/"> {val.address} </a></div>
 						</div>
 					</div>
 						})

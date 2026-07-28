@@ -24,7 +24,7 @@ export default function Updatelatestnews() {
             setSubtitle(res.data.subtitle)
             setComment(res.data.comment)
         })  
-        },[])
+        },[id])
         
         const data=(e)=>{
          e.preventDefault()

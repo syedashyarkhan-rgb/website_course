@@ -34,7 +34,7 @@ export default function Updateteacher() {
             setIcon4(res.data.icon4)
             setIcon5(res.data.icon5)
         })  
-        },[])
+        },[id])
 
         const doadd = (e) => {
         e.preventDefault();

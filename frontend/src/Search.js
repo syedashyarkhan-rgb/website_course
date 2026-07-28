@@ -10,7 +10,7 @@ export default function Search() {
 	useEffect(()=>{
         Axios.get("http://localhost:3000/findcourses/"+search)
         .then(res => setCourses(res.data.data))
-        },[])
+        },[search])
 
   
   

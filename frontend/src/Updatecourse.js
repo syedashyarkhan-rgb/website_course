@@ -31,7 +31,7 @@ export default function Updatecourse() {
            
            
         })  
-        },[])
+        },[id])
        
          const doadd=(e)=>{
 

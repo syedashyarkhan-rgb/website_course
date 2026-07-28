@@ -23,7 +23,7 @@ import MEvent from './MEvent';
 import MNewspost from './MNewspost';
 import MLatestnews from './MLatestnews';
 import MContact from './MContact';
-import Tables from './Tables';
+// import Tables from './Tables';
 import Teacher from './Teacher';
 import MTeacher from './MTeacher';
 import MTeacherBecome from './MTeacherBecome';

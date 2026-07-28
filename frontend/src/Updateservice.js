@@ -22,7 +22,7 @@ export default function Updateservice() {
             setTitle(res.data.title)
             setPara(res.data.para)
         })  
-        },[])
+        },[id])
 
         const data=(e)=>{
     

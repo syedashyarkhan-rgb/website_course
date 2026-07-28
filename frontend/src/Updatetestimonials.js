@@ -25,7 +25,7 @@ export default function Updatetestimonials() {
             setTitle(res.data.title)
             setSubtitle(res.data.subtitle)
         })  
-        },[])
+        },[id])
 
         const  doadd=(e)=>{
     e.preventDefault();

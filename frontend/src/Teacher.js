@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import Footer from "./Footer";
 import Header from "./Header";
 import MenuContainer from "./MenuContainer";
-import Myhouse from "./Myhouse";
+// import Myhouse from "./Myhouse";
 import Axios  from "axios";
 
 export default function Teacher(){
@@ -50,19 +50,19 @@ export default function Teacher(){
 							<div className="col-lg-4 teacher">
 					<div className="card">
 						<div className="card_img">
-							<div className="card_plus trans_200 text-center"><a href="#">{v.number}</a></div>
+							<div className="card_plus trans_200 text-center"><a href="/">{v.number}</a></div>
 							<img className="card-img-top trans_200" src={"images/"+v.src} alt="https://unsplash.com/@michaeldam" />
 						</div>
 						<div className="card-body text-center">
-							<div className="card-title"><a href="#">{v.title}</a></div>
+							<div className="card-title"><a href="/">{v.title}</a></div>
 							<div className="card-text">{v.name}</div>
 							<div className="teacher_social">
 								<ul className="menu_social">
-									<li className="menu_social_item"><a href="#"><i className={""+v.icon1}></i></a></li>
-									<li className="menu_social_item"><a href="#"><i className={""+v.icon2}></i></a></li>
-									<li className="menu_social_item"><a href="#"><i className={""+v.icon3}></i></a></li>
-									<li className="menu_social_item"><a href="#"><i className={""+v.icon4}></i></a></li>
-									<li className="menu_social_item"><a href="#"><i className={""+v.icon5}></i></a></li>
+									<li className="menu_social_item"><a href="/"><i className={""+v.icon1}></i></a></li>
+									<li className="menu_social_item"><a href="/"><i className={""+v.icon2}></i></a></li>
+									<li className="menu_social_item"><a href="/"><i className={""+v.icon3}></i></a></li>
+									<li className="menu_social_item"><a href="/"><i className={""+v.icon4}></i></a></li>
+									<li className="menu_social_item"><a href="/"><i className={""+v.icon5}></i></a></li>
 								</ul>
 							</div>
 						</div>
@@ -94,7 +94,7 @@ export default function Teacher(){
 					</div>
 					<p className="become_text">{v.para}</p>
 					<div className="become_button text-center trans_200">
-						<a href="#">{v.button}</a>
+						<a href="/">{v.button}</a>
 					</div>
 				</div>
 

@@ -24,7 +24,7 @@ export default function Updateteacherbecome() {
             setButton(res.data.button)
             setSrc(res.data.src)
         })  
-        },[])
+        },[id])
 
        const doadd = (e) => {
         e.preventDefault();

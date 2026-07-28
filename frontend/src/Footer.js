@@ -56,11 +56,11 @@ export default function Footer(){
 						<div className="footer_column_title">Menu</div>
 						<div className="footer_column_content">
 							<ul>
-								<li className="footer_list_item"><a href="#">Home</a></li>
-								<li className="footer_list_item"><a href="#">About Us</a></li>
-								<li className="footer_list_item"><a href="courses">Courses</a></li>
-								<li className="footer_list_item"><a href="news">News</a></li>
-								<li className="footer_list_item"><a href="contacts">Contact</a></li>
+								<li className="footer_list_item"><a href="/home">Home</a></li>
+								<li className="footer_list_item"><a href="/about">About Us</a></li>
+								<li className="footer_list_item"><a href="/courses">Courses</a></li>
+								<li className="footer_list_item"><a href="/news">News</a></li>
+								<li className="footer_list_item"><a href="/contacts">Contact</a></li>
 							</ul>
 						</div>
 					</div>
@@ -71,11 +71,11 @@ export default function Footer(){
 						<div className="footer_column_title">Usefull Links</div>
 						<div className="footer_column_content">
 							<ul>
-								<li className="footer_list_item"><a href="#">Testimonials</a></li>
-								<li className="footer_list_item"><a href="#">FAQ</a></li>
-								<li className="footer_list_item"><a href="#">Community</a></li>
-								<li className="footer_list_item"><a href="#">Campus Pictures</a></li>
-								<li className="footer_list_item"><a href="#">Tuitions</a></li>
+								<li className="footer_list_item"><a href="/">Testimonials</a></li>
+								<li className="footer_list_item"><a href="/">FAQ</a></li>
+								<li className="footer_list_item"><a href="/">Community</a></li>
+								<li className="footer_list_item"><a href="/">Campus Pictures</a></li>
+								<li className="footer_list_item"><a href="/">Tuitions</a></li>
 							</ul>
 						</div>
 					</div>
@@ -115,7 +115,7 @@ export default function Footer(){
 			<div className="footer_bar d-flex flex-column flex-sm-row align-items-center">
 				<div className="footer_copyright">
 					<span>
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i className="fa fa-heart" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i className="fa fa-heart" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank" rel="noreferrer">Colorlib</a>
 </span>
 				</div>
 				<div className="footer_social ml-sm-auto">

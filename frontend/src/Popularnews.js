@@ -63,9 +63,9 @@ export default function Popularnews(){
 										<a href="news_post.html"> {val.title} </a>
 									</div>
 									<div className="news_post_meta">
-										<span className="news_post_author"><a href="#"> {val.subtitle} </a></span>
+										<span className="news_post_author"><a href="/"> {val.subtitle} </a></span>
 										<span> {val.slash} </span>
-										<span className="news_post_comments"><a href="#"> {val.comment} </a></span>
+										<span className="news_post_comments"><a href="/"> {val.comment} </a></span>
 									</div>
 								</div>
 							</div>
@@ -86,9 +86,9 @@ export default function Popularnews(){
 					
 							 <div className="news_page_nav">
 						<ul>
-							<li className="active text-center trans_200"><a href="#"> 01</a></li>
-							<li className="text-center trans_200"><a href="#"> 02 </a></li>
-							<li className="text-center trans_200"><a href="#"> 03 </a></li>
+							<li className="active text-center trans_200"><a href="/"> 01</a></li>
+							<li className="text-center trans_200"><a href="/"> 02 </a></li>
+							<li className="text-center trans_200"><a href="/"> 03 </a></li>
 						</ul>
 					</div>
 						
@@ -107,7 +107,7 @@ export default function Popularnews(){
 							</div>
 							<ul className="sidebar_list">{
 								newspost.map((item)=>{
-									return <li className="sidebar_list_item"><a href="#"> {item.category} </a></li>
+									return <li className="sidebar_list_item"><a href="/"> {item.category} </a></li>
 
 								})
 								// uniqueById = [...new Map(newspost.map(item => [item.id, item])).values()]
@@ -145,9 +145,9 @@ export default function Popularnews(){
 									</div>
 									<div className="latest_post_title"><a href="news_post.html"> {ans.title} </a></div>
 									<div className="latest_post_meta">
-										<span className="latest_post_author"><a href="#"> {ans.subtitle} </a></span>
+										<span className="latest_post_author"><a href="/"> {ans.subtitle} </a></span>
 										<span>|</span>
-										<span className="latest_post_comments"><a href="#"> {ans.comment} </a></span>
+										<span className="latest_post_comments"><a href="/"> {ans.comment} </a></span>
 									</div>
 								</div>
 									})
@@ -164,13 +164,13 @@ export default function Popularnews(){
 								<h3>Tags</h3>
 							</div>
 							 <div className="tags d-flex flex-row flex-wrap">
-								<div className="tag"><a href="#"> Tags </a></div>
-								<div className="tag"><a href="#">Course  </a></div>
-								<div className="tag"><a href="#"> Design </a></div>
-								<div className="tag"><a href="#"> FAQ </a></div>
-								<div className="tag"><a href="#">Teachers </a></div>
-								<div className="tag"><a href="#"> School </a></div>
-								<div className="tag"><a href="#"> Graduate </a></div>
+								<div className="tag"><a href="/"> Tags </a></div>
+								<div className="tag"><a href="/">Course  </a></div>
+								<div className="tag"><a href="/"> Design </a></div>
+								<div className="tag"><a href="/"> FAQ </a></div>
+								<div className="tag"><a href="/">Teachers </a></div>
+								<div className="tag"><a href="/"> School </a></div>
+								<div className="tag"><a href="/"> Graduate </a></div>
 							</div>
 								
 						</div>

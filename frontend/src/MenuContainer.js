@@ -15,23 +15,23 @@ export default function MenuContainer()
 		<div className="menu_inner menu_mm">
 			<div className="menu menu_mm">
 				<ul className="menu_list menu_mm">
-					<li className="menu_item menu_mm"><a href="#">Home</a></li>
-					<li className="menu_item menu_mm"><a href="#">About us</a></li>
-					<li className="menu_item menu_mm"><a href="courses.html">Courses</a></li>
-					<li className="menu_item menu_mm"><a href="elements.html">Elements</a></li>
-					<li className="menu_item menu_mm"><a href="news.html">News</a></li>
-					<li className="menu_item menu_mm"><a href="contact.html">Contact</a></li>
+					<li className="menu_item menu_mm"><a href="/home">Home</a></li>
+					<li className="menu_item menu_mm"><a href="/about">About us</a></li>
+					<li className="menu_item menu_mm"><a href="/courses">Courses</a></li>
+					{/* <li className="menu_item menu_mm"><a href="elements.html">Elements</a></li> */}
+					<li className="menu_item menu_mm"><a href="/news">News</a></li>
+					<li className="menu_item menu_mm"><a href="/contacts">Contact</a></li>
 				</ul>
 
 				{/* <!-- Menu Social --> */}
 				
 				<div className="menu_social_container menu_mm">
 					<ul className="menu_social menu_mm">
-						<li className="menu_social_item menu_mm"><a href="#"><i className="fab fa-pinterest"></i></a></li>
-						<li className="menu_social_item menu_mm"><a href="#"><i className="fab fa-linkedin-in"></i></a></li>
-						<li className="menu_social_item menu_mm"><a href="#"><i className="fab fa-instagram"></i></a></li>
-						<li className="menu_social_item menu_mm"><a href="#"><i className="fab fa-facebook-f"></i></a></li>
-						<li className="menu_social_item menu_mm"><a href="#"><i className="fab fa-twitter"></i></a></li>
+						<li className="menu_social_item menu_mm"><a href="/"><i className="fab fa-pinterest"></i></a></li>
+						<li className="menu_social_item menu_mm"><a href="/"><i className="fab fa-linkedin-in"></i></a></li>
+						<li className="menu_social_item menu_mm"><a href="/"><i className="fab fa-instagram"></i></a></li>
+						<li className="menu_social_item menu_mm"><a href="/"><i className="fab fa-facebook-f"></i></a></li>
+						<li className="menu_social_item menu_mm"><a href="/"><i className="fab fa-twitter"></i></a></li>
 					</ul>
 				</div>
 

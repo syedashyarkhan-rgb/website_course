@@ -32,7 +32,7 @@ export default function Updatecontact() {
             setIcon3(res.data.icon3)
             setMessage(res.data.message)
         })  
-        },[])
+        },[id])
 
         const add=(e)=>{
         
