@@ -230,151 +230,19 @@ export default function Adminuser() {
             </div>
           </section>
 
-           {/* <section className="row g-3 mt-1">
-            <div className="col-12 col-xl-8">
-              <div className="panel">
-                <div className="panel-header">
-                  <div>
-                    <h2 className="h5 mb-1 section-title"><i className="bi bi-graph-up-arrow" aria-hidden="true"></i><span>Sales Performance</span></h2>
-                    <p className="text-muted mb-0">Monthly revenue compared with operational targets.</p>
-                  </div>
-                  <a className="btn btn-light btn-sm" href="charts.html">View Details</a>
-                </div>
-
-                <div className="chart-bars" aria-label="Sales performance chart">
-                  <div className="chart-column bar-42"><span></span><small>Jan</small></div>
-                  <div className="chart-column bar-58"><span></span><small>Feb</small></div>
-                  <div className="chart-column bar-51"><span></span><small>Mar</small></div>
-                  <div className="chart-column bar-72"><span></span><small>Apr</small></div>
-                  <div className="chart-column bar-66"><span></span><small>May</small></div>
-                  <div className="chart-column bar-83"><span></span><small>Jun</small></div>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-12 col-xl-4">
-              <div className="panel h-100">
-                <div className="panel-header">
-                  <div>
-                    <h2 className="h5 mb-1 section-title"><i className="bi bi-activity" aria-hidden="true"></i><span>Team Activity</span></h2>
-                    <p className="text-muted mb-0">Recent operational updates.</p>
-                  </div>
-                </div>
-
-                <div className="activity-list">
-                  <div className="activity-item"><span className="activity-dot bg-primary"></span><div><p className="mb-1 fw-semibold">New campaign launched</p><p className="text-muted small mb-0">Marketing team published the May offer.</p></div></div>
-                  <div className="activity-item"><span className="activity-dot bg-success"></span><div><p className="mb-1 fw-semibold">Payment batch cleared</p><p className="text-muted small mb-0">246 invoices were processed successfully.</p></div></div>
-                  <div className="activity-item"><span className="activity-dot bg-warning"></span><div><p className="mb-1 fw-semibold">Support queue rising</p><p className="text-muted small mb-0">Average first response time is 18 minutes.</p></div></div>
-                </div>
-              </div>
-            </div>
-          </section>  */}
-
-           {/* <section className="panel mt-3">
-            <div className="panel-header">
-              <div>
-                <h2 className="h5 mb-1 section-title"><i className="bi bi-people" aria-hidden="true"></i><span>Recent Users</span></h2>
-                <p className="text-muted mb-0">Latest account activity across the workspace.</p>
-              </div>
-              <a className="btn btn-outline-secondary btn-sm" href="users.html">Manage Users</a>
-            </div>
-            <div className="table-responsive">
-              <table className="table align-middle mb-0">
-                <thead><tr><th scope="col">User</th><th scope="col">Role</th><th scope="col">Team</th><th scope="col">Status</th><th scope="col">Joined</th><th scope="col" className="text-end">Action</th></tr></thead>
-                <tbody>
-                  <tr>
-                    <td>
-                      <div className="d-flex align-items-center gap-2">
-                        <img className="avatar-img avatar-sm" src="../assets/images/avatar/avatar-1.jpg" alt="Sarah Ahmed"/>
-                        <div>
-                          <p className="fw-semibold mb-0">Sarah Ahmed</p>
-                          <p className="text-muted small mb-0">sarah@example.com</p>
-                        </div>
-                      </div>
-                    </td>
-                    <td>Admin</td>
-                    <td>Operations</td>
-                    <td><span className="badge text-bg-success">Active</span></td>
-                    <td>Jan 12, 2026</td>
-                    <td className="text-end"><a className="btn btn-light btn-sm" href="user-details.html">View</a></td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="d-flex align-items-center gap-2">
-                        <img className="avatar-img avatar-sm" src="../assets/images/avatar/avatar-2.jpg" alt="Rafi Khan"/>
-                        <div>
-                          <p className="fw-semibold mb-0">Rafi Khan</p>
-                          <p className="text-muted small mb-0">rafi@example.com</p>
-                        </div>
-                      </div>
-                    </td>
-                    <td>Manager</td>
-                    <td>Sales</td>
-                    <td><span className="badge text-bg-success">Active</span></td>
-                    <td>Feb 03, 2026</td>
-                    <td className="text-end"><a className="btn btn-light btn-sm" href="user-details.html">View</a></td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="d-flex align-items-center gap-2">
-                        <img className="avatar-img avatar-sm" src="../assets/images/avatar/avatar-3.jpg" alt="Nadia Islam"/>
-                        <div>
-                          <p className="fw-semibold mb-0">Nadia Islam</p>
-                          <p className="text-muted small mb-0">nadia@example.com</p>
-                        </div>
-                      </div>
-                    </td>
-                    <td>Editor</td>
-                    <td>Content</td>
-                    <td><span className="badge text-bg-warning">Pending</span></td>
-                    <td>Mar 18, 2026</td>
-                    <td className="text-end"><a className="btn btn-light btn-sm" href="user-details.html">View</a></td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="d-flex align-items-center gap-2">
-                        <img className="avatar-img avatar-sm" src="../assets/images/avatar/avatar-4.jpg" alt="Mina Torres"/>
-                        <div>
-                          <p className="fw-semibold mb-0">Mina Torres</p>
-                          <p className="text-muted small mb-0">mina@example.com</p>
-                        </div>
-                      </div>
-                    </td>
-                    <td>Viewer</td>
-                    <td>Finance</td>
-                    <td><span className="badge text-bg-secondary">Suspended</span></td>
-                    <td>Apr 07, 2026</td>
-                    <td className="text-end"><a className="btn btn-light btn-sm" href="user-details.html">View</a></td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <div className="d-flex align-items-center gap-2">
-                        <img className="avatar-img avatar-sm" src="../assets/images/avatar/avatar-5.jpg" alt="Jon Oliver"/>
-                        <div>
-                          <p className="fw-semibold mb-0">Jon Oliver</p>
-                          <p className="text-muted small mb-0">jon@example.com</p>
-                        </div>
-                      </div>
-                    </td>
-                    <td>Analyst</td>
-                    <td>Data</td>
-                    <td><span className="badge text-bg-success">Active</span></td>
-                    <td>Apr 22, 2026</td>
-                    <td className="text-end"><a className="btn btn-light btn-sm" href="user-details.html">View</a></td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </section>  */}
         </div>
       </main>
 
-      <footer className="admin-footer">
-        <div className="container-fluid px-3 px-lg-4">
-          <span>Copyright 2026 adminHMD. <br/> Developed by <a target="_blank" className="fw-bold text-success" href="https://github.com/HasanMahmudDev">Md. Hasan Mahmud</a> • Distributed by <a target="_blank" className="fw-bold text-success" href="https://themewagon.com">ThemeWagon</a> </span>
-          <span>Professional dashboard template.</span>
-        </div>
-      </footer>
+     <footer className="admin-footer">
+  <div className="container-fluid px-3 px-lg-4">
+    <span>
+      Copyright 2026 adminHMD. <br />
+      Developed by <a href="https://github.com/HasanMahmudDev" target="_blank" rel="noreferrer" className="fw-bold text-success">Md. Hasan Mahmud</a>
+      • Distributed by <a href="https://themewagon.com" target="_blank" rel="noreferrer" className="fw-bold text-success">ThemeWagon</a>
+    </span>
+    <span>Professional dashboard template.</span>
+  </div>
+</footer>
     </div>
   </div>
         </>

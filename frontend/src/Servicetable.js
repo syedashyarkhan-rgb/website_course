@@ -193,12 +193,9 @@ export default function Servicetable() {
                 <td>{item.src}</td>
                 <td>{item.title}</td>
                 <td>{item.para}</td>
-                <td><a href='#' onClick={() => delservice(item._id)}>delete</a></td>
+                <td><a href='/' onClick={(e) =>{e.preventDefault(); delservice(item._id)}}>delete</a></td>
                 <td><a href={"/msingleservice/" + item._id}>Edit</a></td>
-                    <td>Operations</td>
-                    <td><span className="badge text-bg-success">Active</span></td>
-                    <td>Jan 12, 2026</td>
-                    <td className="text-end"><a className="btn btn-light btn-sm" href="user-details.html">View</a></td>
+                   
                   </tr>
                     })
                   }
@@ -213,11 +210,15 @@ export default function Servicetable() {
         //////////////// ================== COde Ending ====================== ////////////////////////
         */}
     <footer className="admin-footer">
-        <div className="container-fluid px-3 px-lg-4">
-          <span>Copyright 2026 adminHMD. <br/> Developed by <a target="_blank" className="fw-bold text-success" href="https://github.com/HasanMahmudDev">Md. Hasan Mahmud</a> • Distributed by <a target="_blank" className="fw-bold text-success" href="https://themewagon.com">ThemeWagon</a> </span>
-          <span>Professional dashboard template.</span>
-        </div>
-      </footer>
+  <div className="container-fluid px-3 px-lg-4">
+    <span>
+      Copyright 2026 adminHMD. <br />
+      Developed by <a href="https://github.com/HasanMahmudDev" target="_blank" rel="noreferrer" className="fw-bold text-success">Md. Hasan Mahmud</a>
+      • Distributed by <a href="https://themewagon.com" target="_blank" rel="noreferrer" className="fw-bold text-success">ThemeWagon</a>
+    </span>
+    <span>Professional dashboard template.</span>
+  </div>
+</footer>
     </div>
   </div>
 
