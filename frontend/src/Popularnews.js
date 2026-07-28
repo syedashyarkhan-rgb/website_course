@@ -8,7 +8,7 @@ import Axios from "axios";
 
 export default function Popularnews(){
 	const [newspost,setnewspost]=useState([]);
-	const [categories,setcategories]=useState([]);
+	// const [categories,setcategories]=useState([]);
 	const [latestnews,setlatestnews]=useState([]);
 	// const [newstag,setnewstag]=useState([]);
 	
@@ -33,7 +33,7 @@ export default function Popularnews(){
     return (
 
         <>
-        <div classNameName="news">
+        <div className="news">
 		<div className="container">
 			<div className="row">
 				
