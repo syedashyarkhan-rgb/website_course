@@ -63,6 +63,9 @@ app.use(fileUpload());
 //   }
 //   console.log('MySql Connected...');
 // });
+app.get("/", (req, res) => {
+  res.send("Backend is running successfully!");
+});
 
 
 /////////////////////////- MONGO DB CONNECTIONS -///////////////////////////////////

@@ -17,7 +17,7 @@ export default function Adminuser() {
         <>
             <h2> Welcome to User Admin Dashboard</h2>
             {/* <Link to={"/mcourse"}>Course List</Link> */}
-            <button onClick={handleLogout}>Logout</button>
+           
 
 
 
@@ -151,7 +151,7 @@ export default function Adminuser() {
                 <li><a className="dropdown-item" href="profile.html">Profile</a></li>
                 <li><a className="dropdown-item" href="settings.html">Account settings</a></li>
                 <li><hr className="dropdown-divider"/></li>
-                <li><a className="dropdown-item" href="login.html">Sign out</a></li>
+                <li><a className="dropdown-item" href="login.html"> <button onClick={handleLogout}>Logout</button></a></li>
               </ul>
             </div>
           </div>
