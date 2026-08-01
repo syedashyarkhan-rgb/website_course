@@ -9,7 +9,7 @@ export default function Hero(){
 	const [heroitem,sethero] = useState([]);
 	
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/mallheros")
+        Axios.get("http://YOUR-BACKEND-URL/mallheros")
         .then(res => {sethero(res.data.data);	
 		})
         },[])
