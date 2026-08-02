@@ -1,3 +1,5 @@
+import Footer from "./Footer";
+import Header from "./Header";
 import MenuContainer from "./MenuContainer";
 import Popularcontact from "./Popularcontact";
 // import Myhouse from "./Myhouse";
@@ -6,10 +8,10 @@ import Popularcontact from "./Popularcontact";
 export default function Contact(){
     return(
         <>
-        
+          <div className="super_container">
 	{/* <!-- Header --> */}
 
-	
+	<Header/>
 	{/* <!-- Menu --> */}
 	<MenuContainer />
 	
@@ -32,8 +34,8 @@ export default function Contact(){
 	<Popularcontact />
 
 	{/* <!-- Footer --> */}
-
-
+     <Footer/>
+    </div>
         
         
         </>

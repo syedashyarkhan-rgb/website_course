@@ -2,8 +2,8 @@
 import './App.css';
 import {BrowserRouter as Router, Routes, Route} from 'react-router-dom'
 import Home from './Home';
-import Header from './Header';
-import Footer from './Footer';
+// import Header from './Header';
+// import Footer from './Footer';
 import Contact from './Contact';
 import News from "./News"
 import Courses from './Courses';
@@ -63,8 +63,8 @@ function App() {
   return (
     <AuthProvider>
     <Router>
-      <div className="super_container">
-        <Header />
+      {/* <div className="super_container"> */}
+        {/* <Header /> */}
         <Routes>
           <Route path='/' element={<Home />}></Route>
           <Route path='/home' element={<Home />}></Route>
@@ -147,8 +147,8 @@ function App() {
 
           
         </Routes>
-        <Footer />
-      </div>
+        {/* <Footer /> */}
+      {/* </div> */}
     </Router> 
     
      </AuthProvider>

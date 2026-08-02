@@ -1,4 +1,6 @@
 
+import Footer from "./Footer";
+import Header from "./Header";
 import MenuContainer from "./MenuContainer";
 // import Myhouse from "./Myhouse";
 import Popularnews from "./Popularnews";
@@ -12,7 +14,7 @@ export default function News(){
     <div className="super_container">
 
 	{/* <!-- Header --> */}
-
+       <Header/>
 	
 	
 	{/* <!-- Menu --> */}
@@ -37,7 +39,7 @@ export default function News(){
 
 	{/* <!-- Footer --> */}
 
-	
+	<Footer/>
 
 </div>
     

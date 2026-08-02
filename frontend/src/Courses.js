@@ -1,4 +1,5 @@
 
+import Header from "./Header";
 import MenuContainer from "./MenuContainer";
 // import Myhouse from "./Myhouse";
 import Popular from "./popular";
@@ -9,9 +10,9 @@ export default function Courses(){
         <>
         
 	
-
+     <div className="super_container">
 	
-	
+	<Header/>
 	{/* <!-- Menu --> */}
 	<MenuContainer />
 	
@@ -33,8 +34,9 @@ export default function Courses(){
 	<Popular />
 
 	{/* <!-- Footer --> */}
+    <footer/>
 
-	
+	</div>
         
         </>
         

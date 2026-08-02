@@ -11,6 +11,7 @@ import Events from "./Events"
 import { useState,useEffect } from "react";
 
 import Axios from "axios";
+import Header from "./Header";
 
 
 export default function Home()
@@ -24,9 +25,9 @@ export default function Home()
 
     return (
         <>
-
+    <div className="super_container">
 	{/* <!-- Header --> */}
-
+      <Header/>
 	
 	{/* <!-- Menu --> */}
 	<MenuContainer />
@@ -115,8 +116,8 @@ export default function Home()
 	<Events />
 
 	{/* <!-- Footer -->  */}
-
-
+      <footer/>
+    </div>
         </>
     )
 }
