@@ -9,7 +9,7 @@ export default function Hero(){
 	const [heroitem,sethero] = useState([]);
 	
 	useEffect(()=>{
-        Axios.get("http://website-course-j357.vercel.app/mallheros")
+        Axios.get("https://website-course-j357.vercel.app/mallheros")
         .then(res => {sethero(res.data.data);	
 		})
         },[])
