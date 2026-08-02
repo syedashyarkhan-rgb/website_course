@@ -7,7 +7,7 @@ export default function Popular(){
 
 	const [courses,setCourses] = useState([]);
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/allcourses")
+        Axios.get("https://website-course-j357.vercel.app/allcourses")
         .then(res => setCourses(res.data.data))
         },[])
 

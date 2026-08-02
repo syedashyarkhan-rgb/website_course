@@ -16,7 +16,7 @@ export default function Popularnews(){
 	// const uniqueById = [];
 
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/mnewspost")
+        Axios.get("https://website-course-j357.vercel.app/mnewspost")
         .then(res => {setnewspost(res.data.data)})
         },[])
 
@@ -26,7 +26,7 @@ export default function Popularnews(){
         // },[])
 
 		useEffect(()=>{
-        Axios.get("http://localhost:3000/mlatestnews")
+        Axios.get("https://website-course-j357.vercel.app/mlatestnews")
         .then(res => {setlatestnews(res.data.data)})
         },[])
 

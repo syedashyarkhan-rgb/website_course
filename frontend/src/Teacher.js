@@ -9,11 +9,11 @@ export default function Teacher(){
 	const[teacher,setTeacher]=useState([]);
 	const[become,setBecome]=useState([]);
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/mteacher")
+        Axios.get("https://website-course-j357.vercel.app/mteacher")
         .then(res => {setTeacher(res.data.data)})
         },[]) 
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/mbecome")
+        Axios.get("https://website-course-j357.vercel.app/mbecome")
         .then(res => {setBecome(res.data.data)})
         },[]) 
     return(
