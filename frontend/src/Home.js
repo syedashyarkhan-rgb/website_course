@@ -18,7 +18,7 @@ export default function Home()
 
 	const [coursess,setCoursess] = useState([]);
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/selectedcourses")
+        Axios.get("https://website-course-j357.vercel.app/selectedcourses")
         .then(res => {setCoursess(res.data.data)})
         },[])
 

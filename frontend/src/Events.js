@@ -4,7 +4,7 @@ import Axios from 'axios';
 export default function Events(){
 	const [event,setevent]=useState([]);
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/mevent")
+        Axios.get("https://website-course-j357.vercel.app/mevent")
         .then(res => {setevent(res.data.data)})
         },[])
     return(

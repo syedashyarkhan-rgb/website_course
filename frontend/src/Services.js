@@ -5,7 +5,7 @@ import Axios from "axios";
 export default function Services(){
 	const [services,setservices]=useState([]);
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/mservice")
+        Axios.get("https://website-course-j357.vercel.app/mservice")
         .then(res => {setservices(res.data.data)})
         },[])
 

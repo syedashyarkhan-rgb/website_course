@@ -6,7 +6,7 @@ export default function Testimonials(){
 	const [testimonials,settestimonials]=useState([])
 
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/mTestimonial")
+        Axios.get("https://website-course-j357.vercel.app/mTestimonial")
         .then(res => {settestimonials(res.data.data)})
         },[])
     return(

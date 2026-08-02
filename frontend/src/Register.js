@@ -14,7 +14,7 @@ export default function Register(){
 
 
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/mregister")
+        Axios.get("https://website-course-j357.vercel.app/mregister")
         .then(res => {setRegitem(res.data.data)})
         },[])
 
