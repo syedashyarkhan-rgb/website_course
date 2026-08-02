@@ -5,7 +5,7 @@ import "./table.css"
 export default function Becometable() {
        const [become, setBecome] = useState([])
       useEffect(() => {
-        Axios.get("http://localhost:3000/mbecome")
+        Axios.get("https://website-course-j357.vercel.app/mbecome")
           .then(res => { setBecome(res.data.data) })
       }, [])
     const delbecome = (ind) => {
@@ -13,7 +13,7 @@ export default function Becometable() {
         const newlist = become.filter(item => item._id !== ind)
         setBecome(newlist)
     
-        Axios.delete("http://localhost:3000/delbecome/" + ind, {
+        Axios.delete("https://website-course-j357.vercel.app/delbecome/" + ind, {
         headers: {
           Authorization: "Bearer " + localStorage.getItem("token")
         }

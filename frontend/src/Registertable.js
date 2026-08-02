@@ -6,7 +6,7 @@ export default function Registertable() {
      const [register, setRegister] = useState([])
      
        useEffect(() => {
-         Axios.get("http://localhost:3000/mregister")
+         Axios.get("https://website-course-j357.vercel.app/mregister")
            .then(res => { setRegister(res.data.data) })
        }, [])
        
@@ -15,7 +15,7 @@ export default function Registertable() {
     const newlist = register.filter(item => item._id !== ind)
     setRegister(newlist)
 
-    Axios.delete("http://localhost:3000/registerdel/" + ind, {
+    Axios.delete("https://website-course-j357.vercel.app/registerdel/" + ind, {
     headers: {
       Authorization: "Bearer " + localStorage.getItem("token")
     }

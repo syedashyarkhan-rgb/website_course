@@ -6,7 +6,7 @@ export default function Newsposttable() {
      const [newspost, setNewspost] = useState([])
 
   useEffect(() => {
-      Axios.get("http://localhost:3000/mnewspost")
+      Axios.get("https://website-course-j357.vercel.app/mnewspost")
         .then(res => { setNewspost(res.data.data) })
     }, [])
 
@@ -15,7 +15,7 @@ export default function Newsposttable() {
       const newlist = newspost.filter(item => item._id !== ind)
       setNewspost(newlist)
   
-      Axios.delete("http://localhost:3000/delnewspost/" + ind, {
+      Axios.delete("https://website-course-j357.vercel.app/delnewspost/" + ind, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }

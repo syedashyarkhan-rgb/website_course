@@ -6,7 +6,7 @@ import "./table.css"
 export default function Servicetable() {
       const [services, setServices] = useState([])
     useEffect(() => {
-        Axios.get("http://localhost:3000/mservice")
+        Axios.get("https://website-course-j357.vercel.app/mservice")
           .then(res => { setServices(res.data.data) })
       }, [])
 
@@ -15,7 +15,7 @@ export default function Servicetable() {
           const newlist = services.filter(item => item._id !== ind)
           setServices(newlist)
       
-          Axios.delete("http://localhost:3000/servicedel/" + ind, {
+          Axios.delete("https://website-course-j357.vercel.app/servicedel/" + ind, {
           headers: {
             Authorization: "Bearer " + localStorage.getItem("token")
           }

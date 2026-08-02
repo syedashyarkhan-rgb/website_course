@@ -5,7 +5,7 @@ import "./table.css"
 export default function Coursetable() {
     const [courses, setCourses] = useState([])
       useEffect(() => {
-        Axios.get("http://localhost:3000/allcourses")
+        Axios.get("https://website-course-j357.vercel.app/allcourses")
           .then(res => { setCourses(res.data.data) })
       }, [])
 
@@ -14,7 +14,7 @@ export default function Coursetable() {
         const newlist = courses.filter(v => v._id !== ind)
         setCourses(newlist)
     
-        Axios.delete("http://localhost:3000/coursedel/" + ind, {
+        Axios.delete("https://website-course-j357.vercel.app/coursedel/" + ind, {
         headers: {
           Authorization: "Bearer " + localStorage.getItem("token")
         }

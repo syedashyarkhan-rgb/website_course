@@ -8,7 +8,7 @@ export default function Contacttable() {
     const [contact, setContact] = useState([])
 
      useEffect(() => {
-        Axios.get("http://localhost:3000/mcontact")
+        Axios.get("https://website-course-j357.vercel.app/mcontact")
           .then(res => { setContact(res.data.data) })
       }, [])
 
@@ -17,7 +17,7 @@ export default function Contacttable() {
           const newlist = contact.filter(item => item._id !== ind)
           setContact(newlist)
       
-          Axios.delete("http://localhost:3000/delcontact/" + ind, {
+          Axios.delete("https://website-course-j357.vercel.app/delcontact/" + ind, {
           headers: {
             Authorization: "Bearer " + localStorage.getItem("token")
           }

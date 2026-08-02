@@ -6,7 +6,7 @@ import "./table.css"
 export default function Herotable() {
     const [hero, setHero] = useState([])
     useEffect(() => {
-        Axios.get("http://localhost:3000/mallheros")
+        Axios.get("https://website-course-j357.vercel.app/mallheros")
           .then(res => { setHero(res.data.data) })
       }, [])
 
@@ -14,7 +14,7 @@ export default function Herotable() {
         const newlist = hero.filter(item => item._id !== ind);
         setHero(newlist);
       
-        Axios.delete("http://localhost:3000/herodel/" + ind, {
+        Axios.delete("https://website-course-j357.vercel.app/herodel/" + ind, {
           headers: {
             Authorization: "Bearer " + localStorage.getItem("token")
           }

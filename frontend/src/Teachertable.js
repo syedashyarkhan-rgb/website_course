@@ -5,7 +5,7 @@ import "./table.css"
 export default function Teachertable() {
      const [teacher, setTeacher] = useState([])
      useEffect(() => {
-         Axios.get("http://localhost:3000/mteacher")
+         Axios.get("https://website-course-j357.vercel.app/mteacher")
            .then(res => { setTeacher(res.data.data) })
        }, [])
        const delteacher = (ind) => {
@@ -13,7 +13,7 @@ export default function Teachertable() {
            const newlist = teacher.filter(item => item._id !== ind)
            setTeacher(newlist)
        
-           Axios.delete("http://localhost:3000/delteacher/" + ind, {
+           Axios.delete("https://website-course-j357.vercel.app/delteacher/" + ind, {
            headers: {
              Authorization: "Bearer " + localStorage.getItem("token")
            }

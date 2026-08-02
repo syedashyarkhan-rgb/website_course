@@ -7,7 +7,7 @@ export default function Latestnewstable() {
      const [latestnews, setlatestnew] = useState([])
 
       useEffect(() => {
-         Axios.get("http://localhost:3000/mlatestnews")
+         Axios.get("https://website-course-j357.vercel.app/mlatestnews")
            .then(res => { setlatestnew(res.data.data) })
        }, [])
 
@@ -16,7 +16,7 @@ export default function Latestnewstable() {
            const newlist = latestnews.filter(item => item._id !== ind)
            setlatestnew(newlist)
        
-           Axios.delete("http://localhost:3000/delLatestnews/" + ind, {
+           Axios.delete("https://website-course-j357.vercel.app/delLatestnews/" + ind, {
            headers: {
              Authorization: "Bearer " + localStorage.getItem("token")
            }

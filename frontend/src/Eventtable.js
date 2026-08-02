@@ -5,7 +5,7 @@ import "./table.css"
 export default function Eventtable() {
      const [event, setEvent] = useState([])
       useEffect(() => {
-         Axios.get("http://localhost:3000/mevent")
+         Axios.get("https://website-course-j357.vercel.app/mevent")
            .then(res => { setEvent(res.data.data) })
        }, [])
        const delevent = (ind) => {
@@ -13,7 +13,7 @@ export default function Eventtable() {
            const newlist = event.filter(item => item._id !== ind)
            setEvent(newlist)
        
-           Axios.delete("http://localhost:3000/delevent/" + ind, {
+           Axios.delete("https://website-course-j357.vercel.app/delevent/" + ind, {
            headers: {
              Authorization: "Bearer " + localStorage.getItem("token")
            }

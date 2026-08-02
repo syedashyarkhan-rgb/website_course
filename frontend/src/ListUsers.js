@@ -18,7 +18,7 @@ export default function ListUsers()
             const newlist = users.filter(v => v._id !== ind)
             setUsers(newlist)
         
-            Axios.delete("http://localhost:3000/userdel/" + ind, {
+            Axios.delete("https://website-course-j357.vercel.app/userdel/" + ind, {
             headers: {
               Authorization: "Bearer " + localStorage.getItem("token")
             }

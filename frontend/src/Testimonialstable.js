@@ -6,7 +6,7 @@ export default function Testimonialstable() {
      const [testimonial, setTestimonial] = useState([])
      
      useEffect(() => {
-        Axios.get("http://localhost:3000/mTestimonial")
+        Axios.get("https://website-course-j357.vercel.app/mTestimonial")
           .then(res => { setTestimonial(res.data.data) })
       }, [])
 
@@ -15,7 +15,7 @@ export default function Testimonialstable() {
         const newlist = testimonial.filter(item => item._id !== ind)
         setTestimonial(newlist)
     
-        Axios.delete("http://localhost:3000/delTestimonial/" + ind, {
+        Axios.delete("https://website-course-j357.vercel.app/delTestimonial/" + ind, {
         headers: {
           Authorization: "Bearer " + localStorage.getItem("token")
         }
