@@ -8,7 +8,7 @@ export default function Search() {
   const {search} = useParams();
   const [courses,setCourses] = useState([]);
 	useEffect(()=>{
-        Axios.get("http://localhost:3000/findcourses/"+search)
+        Axios.get("https://website-course-j357.vercel.app/findcourses/"+search)
         .then(res => setCourses(res.data.data))
         },[search])
 

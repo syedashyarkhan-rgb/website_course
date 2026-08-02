@@ -7,7 +7,7 @@ export default function UserRegister(){
 	const[password,setPassword]=useState("")
 
 	const handleRegister = () => {
-		Axios.post("http://localhost:3000/userregister", {
+		Axios.post("https://website-course-j357.vercel.app/userregister", {
 			name,
 			password,
 			email

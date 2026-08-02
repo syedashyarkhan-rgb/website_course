@@ -8,7 +8,7 @@ export default function ListUsers()
       const [users, setUsers] = useState([])
 
         useEffect(() => {
-          Axios.get("http://localhost:3000/listuser")
+          Axios.get("https://website-course-j357.vercel.app/listuser")
             .then(res => { setUsers(res.data.data) })
         }, [])
 
