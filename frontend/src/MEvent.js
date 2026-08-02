@@ -22,7 +22,7 @@ export default function MEvent() {
         data.append("pic",picture[0]);
        
         
-     Axios.post("http://localhost:3000/mevent",data,
+     Axios.post("https://website-course-j357.vercel.app/mevent",data,
         {
             headers:{"Content-Type":"multipart/form-data",
              Authorization: `Bearer ${localStorage.getItem("token")}`    

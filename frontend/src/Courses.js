@@ -1,4 +1,5 @@
 
+import Footer from "./Footer";
 import Header from "./Header";
 import MenuContainer from "./MenuContainer";
 // import Myhouse from "./Myhouse";
@@ -34,7 +35,7 @@ export default function Courses(){
 	<Popular />
 
 	{/* <!-- Footer --> */}
-    <footer/>
+    <Footer/>
 
 	</div>
         

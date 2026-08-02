@@ -12,6 +12,7 @@ import { useState,useEffect } from "react";
 
 import Axios from "axios";
 import Header from "./Header";
+import Footer from "./Footer";
 
 
 export default function Home()
@@ -116,8 +117,9 @@ export default function Home()
 	<Events />
 
 	{/* <!-- Footer -->  */}
-      <footer/>
-    </div>
+      <Footer/>
+    
+	</div>
         </>
     )
 }
