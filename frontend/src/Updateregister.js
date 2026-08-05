@@ -11,7 +11,7 @@ export default function Updateregister() {
     
 
     useEffect(()=>{
-        Axios.get("http://localhost:3000/msingleregister/"+id, {
+        Axios.get("https://website-course-j357.vercel.app/msingleregister/"+id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -36,7 +36,7 @@ export default function Updateregister() {
 
         console.log("Yes It's Working")
     
-        Axios.post("http://localhost:3000/updateregister",data, {
+        Axios.post("https://website-course-j357.vercel.app/updateregister",data, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }

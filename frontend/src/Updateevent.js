@@ -12,7 +12,7 @@ export default function Updateevent() {
 
         const {id} = useParams();
          useEffect(()=>{
-        Axios.get("http://localhost:3000/msingleevent/"+id, {
+        Axios.get("https://website-course-j357.vercel.app/msingleevent/"+id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -42,7 +42,7 @@ export default function Updateevent() {
         data.append("pic",picture[0]);
        
         
-     Axios.post("http://localhost:3000/updateevent",data,
+     Axios.post("https://website-course-j357.vercel.app/updateevent",data,
         {
             headers:{"Content-Type":"multipart/form-data",
             Authorization: "Bearer " + localStorage.getItem("token")} 

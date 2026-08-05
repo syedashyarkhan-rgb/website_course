@@ -12,7 +12,7 @@ export default function Updateteacherbecome() {
     
 
     useEffect(()=>{
-        Axios.get("http://localhost:3000/msinglebecome/"+id, {
+        Axios.get("https://website-course-j357.vercel.app/msinglebecome/"+id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -37,7 +37,7 @@ export default function Updateteacherbecome() {
         data.append("button",button);
         data.append("src",src[0]);
        
-        Axios.post("http://localhost:3000/updateteacherbecome",data,
+        Axios.post("https://website-course-j357.vercel.app/updateteacherbecome",data,
         {
             headers:{"Content-Type":"multipart/form-data",
              Authorization: "Bearer " + localStorage.getItem("token")}

@@ -16,7 +16,7 @@ export default function Updatecontact() {
     
 
     useEffect(()=>{
-        Axios.get("http://localhost:3000/msinglecontact/"+id, {
+        Axios.get("https://website-course-j357.vercel.app/msinglecontact/"+id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -51,7 +51,7 @@ export default function Updatecontact() {
         console.log("Yes It's Working")
        
         
-     Axios.post("http://localhost:3000/updatecontact",data,
+     Axios.post("https://website-course-j357.vercel.app/updatecontact",data,
         {
             headers:{"Content-Type":"multipart/form-data",
             Authorization: "Bearer " + localStorage.getItem("token")} 

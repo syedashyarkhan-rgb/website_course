@@ -14,7 +14,7 @@ export default function Updatecourse() {
       const {id} = useParams();
 
       useEffect(()=>{
-        Axios.get("http://localhost:3000/msinglecourse/"+id, {
+        Axios.get("https://website-course-j357.vercel.app/msinglecourse/"+id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -49,7 +49,7 @@ export default function Updatecourse() {
 
         console.log("Yes It's Working")
     
-        Axios.post("http://localhost:3000/updatecourse",data, {
+        Axios.post("https://website-course-j357.vercel.app/updatecourse",data, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }

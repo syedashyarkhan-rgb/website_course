@@ -20,7 +20,7 @@ export default function UpdateHero() {
   //     })  
   //     },[])
   useEffect(() => {
-    Axios.get("http://localhost:3000/msinglehero/" + id, {
+    Axios.get("https://website-course-j357.vercel.app/msinglehero/" + id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -49,7 +49,7 @@ export default function UpdateHero() {
     //   .then(response => { console.log(response.data) })
     //   .catch(err => { console.log(err) });
 
-    Axios.post("http://localhost:3000/updatehero", data, {
+    Axios.post("https://website-course-j357.vercel.app/updatehero", data, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }

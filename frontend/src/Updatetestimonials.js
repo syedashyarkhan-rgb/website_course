@@ -12,7 +12,7 @@ export default function Updatetestimonials() {
         const {id} = useParams();
 
         useEffect(()=>{
-        Axios.get("http://localhost:3000/msingletestimonial/"+id, {
+        Axios.get("https://website-course-j357.vercel.app/msingletestimonial/"+id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -38,7 +38,7 @@ export default function Updatetestimonials() {
         data.append("subtitle",subtitle);
        console.log("Yes It's Working")
         
-     Axios.post("http://localhost:3000/updatetestimonial",data,
+     Axios.post("https://website-course-j357.vercel.app/updatetestimonial",data,
         {
             headers:{"Content-Type":"multipart/form-data",
             Authorization: "Bearer " + localStorage.getItem("token") }

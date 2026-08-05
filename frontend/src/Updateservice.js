@@ -11,7 +11,7 @@ export default function Updateservice() {
     
 
     useEffect(()=>{
-        Axios.get("http://localhost:3000/msingleservice/"+id, {
+        Axios.get("https://website-course-j357.vercel.app/msingleservice/"+id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -35,7 +35,7 @@ export default function Updateservice() {
         
        console.log("Yes It's Working")
         
-     Axios.post("http://localhost:3000/updateservice",data,
+     Axios.post("https://website-course-j357.vercel.app/updateservice",data,
         {
             headers:{"Content-Type":"multipart/form-data",
            Authorization: "Bearer " + localStorage.getItem("token")} 

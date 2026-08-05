@@ -18,7 +18,7 @@ export default function Updatenewspost() {
     
 
     useEffect(()=>{
-        Axios.get("http://localhost:3000/msinglenewspost/"+id, {
+        Axios.get("https://website-course-j357.vercel.app/msinglenewspost/"+id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -56,7 +56,7 @@ export default function Updatenewspost() {
         data.append("category",category);
        
         
-     Axios.post("http://localhost:3000/updatenewspost",data,
+     Axios.post("https://website-course-j357.vercel.app/updatenewspost",data,
         {
             headers:{"Content-Type":"multipart/form-data",
              Authorization: "Bearer " + localStorage.getItem("token")} 

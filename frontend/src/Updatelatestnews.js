@@ -12,7 +12,7 @@ export default function Updatelatestnews() {
     
 
     useEffect(()=>{
-        Axios.get("http://localhost:3000/msinglelatestnews/"+id, {
+        Axios.get("https://website-course-j357.vercel.app/msinglelatestnews/"+id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -36,7 +36,7 @@ export default function Updatelatestnews() {
         data.append("subtitle",subtitle);
         data.append("comment",comment);
         
-     Axios.post("http://localhost:3000/updatelatestnews",data,
+     Axios.post("https://website-course-j357.vercel.app/updatelatestnews",data,
         {
             headers:{"Content-Type":"multipart/form-data",
                 Authorization: "Bearer " + localStorage.getItem("token") }

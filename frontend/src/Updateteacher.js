@@ -17,7 +17,7 @@ export default function Updateteacher() {
     
 
     useEffect(()=>{
-        Axios.get("http://localhost:3000/msingleteacher/"+id, {
+        Axios.get("https://website-course-j357.vercel.app/msingleteacher/"+id, {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("token")
       }
@@ -59,7 +59,7 @@ export default function Updateteacher() {
 
         // const data = {minimage:pic,coursename:title,subcoursename:subtitle,author:author,price:price,subimage:subpic};
         // const data = {coursename:title,subcoursename:subtitle,name:name,price:price,mainimage:pic,author:author,subimage:subpic};
-        Axios.post("http://localhost:3000/updateteacher",data,
+        Axios.post("https://website-course-j357.vercel.app/updateteacher",data,
         {
             headers:{"Content-Type":"multipart/form-data",
              Authorization: "Bearer " + localStorage.getItem("token")} 
