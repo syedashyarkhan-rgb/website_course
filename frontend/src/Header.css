@@ -1,0 +1,59 @@
+
+/* ==========================
+   HEADER LOGIN BUTTON
+========================== */
+
+.header-login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    padding: 0 30px;
+}
+
+.course-login-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-width: 120px;
+    height: 44px;
+    padding: 0 22px;
+
+    background: #2563eb;
+    color: #ffffff !important;
+
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none !important;
+
+    transition: all 0.3s ease;
+}
+
+.course-login-btn:hover {
+    background: #ffffff;
+    color: #2563eb !important;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.18);
+    transform: translateY(-2px);
+}
+
+.course-login-btn i {
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .header-login {
+        padding: 0 15px;
+    }
+
+    .course-login-btn {
+        min-width: 95px;
+        height: 40px;
+        padding: 0 14px;
+    }
+}
