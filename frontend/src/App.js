@@ -70,9 +70,10 @@ function App() {
           <Route path='/home' element={<Home />}></Route>
           <Route path='/about' element={<About />}></Route>
           <Route path='/courses' element={<Courses />}></Route>
+          <Route path="/teacher" element={<Teacher />}></Route>
           <Route path="/news" element={<News />}></Route>
           <Route path="/contacts" element={<Contact />}></Route>
-          <Route path="/teacher" element={<Teacher />}></Route>
+          
           
           {/* <Route path="/tableform" element={<Tableform />}></Route> */}
          

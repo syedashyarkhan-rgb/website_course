@@ -16,8 +16,8 @@ export default function MenuContainer()
 			<div className="menu menu_mm">
 				<ul className="menu_list menu_mm">
 					<li className="menu_item menu_mm"><a href="/home">Home</a></li>
-					<li className="menu_item menu_mm"><a href="/about">About us</a></li>
 					<li className="menu_item menu_mm"><a href="/courses">Courses</a></li>
+					<li className="menu_item menu_mm"><a href="/teacher">Teachers</a></li>
 					{/* <li className="menu_item menu_mm"><a href="elements.html">Elements</a></li> */}
 					<li className="menu_item menu_mm"><a href="/news">News</a></li>
 					<li className="menu_item menu_mm"><a href="/contacts">Contact</a></li>
